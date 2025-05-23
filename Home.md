@@ -1,6 +1,16 @@
+# Table of Contents
+1. [My Topic Title](#Heading-1)
+2. [My topic subtitle](#this-is-a-long-title-for-a-place-to-link-to)
+
 # Heading 1
 
 Here is my text.
+
+| **Information type** | **Description** |
+ --- | ---
+| Concept | Use it to provide conceptual information, answering the question "What is this?" |
+| Task | Use it to provide instructional information, answering the question "How to do this?" |
+| Reference | Use it to provide additional information, such as a table with reference values, or additional information |
 
 ![Bird](https://github.com/user-attachments/assets/fa28bd94-db0c-4d33-b365-57cba79b1f4f)
 | col1 | col2| col3 | col4 |
@@ -9,13 +19,9 @@ Here is my text.
 
 ## Heading 2
 
-### Heading 3
+### This is a long title for a place to link to!
 
 Welcome to the Tech-Writing-Course wiki!
 
 
 [jordan.stanchev@jpdocu.com](mailto:jordan.stanchev@jpdocu.com)
-
-#Table of Contents
-1. [My Topic Title](#My-Topic-Title)
-2. [My topic subtitle](#my-topic-subtitle)
