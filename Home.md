@@ -23,5 +23,11 @@ Here is my text.
 
 Welcome to the Tech-Writing-Course wiki!
 
+<div align="left">
+      <a href="https://www.youtube.com/watch?v=h3h035Eyz5A">
+         <img src="https://img.youtube.com/vi/h3h035Eyz5A/0.jpg" style="width:100%;">
+      </a>
+</div>
+
 
 [jordan.stanchev@jpdocu.com](mailto:jordan.stanchev@jpdocu.com)
