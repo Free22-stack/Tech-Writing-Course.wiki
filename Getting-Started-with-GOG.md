@@ -58,4 +58,9 @@ GOG is a digital distribution platform to:
 
 ![Screenshot #12](https://github.com/user-attachments/assets/66b19e80-04a7-4141-9ecf-70bc869544de)
 
+- You will see your owned games on the application, in which you can click on the game you want to run.
+![Screenshot #14](https://github.com/user-attachments/assets/69f80314-34a6-4d0f-b6df-116b582bd9dd)
+- Lastly, click on the "play" button at the top and the game will run.
+![Screenshot #15](https://github.com/user-attachments/assets/35278ec2-5d38-472c-bc21-3dc769335d55)
+
 
