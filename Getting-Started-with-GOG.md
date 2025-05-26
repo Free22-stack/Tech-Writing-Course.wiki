@@ -43,10 +43,19 @@ GOG is a digital distribution platform to:
 ![Screenshot #6](https://github.com/user-attachments/assets/bfc8503d-f407-44a0-b5e1-4f59e57d97b0)
 
 ## How to run a game
+### Prerequisites
+- You must have the GOG Galaxy Desktop App downloaded, if you don't already have it downloaded, any game you install will download the app with it.
+
+![Screenshot #11](https://github.com/user-attachments/assets/ab78bf79-304f-4e5a-aee4-26bc053fa3b7)
 
 - When you click on the game in your collection, you will have the option to download the game onto your computer.
 ![Screenshot #7 (Cropped)](https://github.com/user-attachments/assets/74f7eddb-235b-457e-b87c-7a6f89e81a47)
 
-- Once downloaded, you will see the game as an application on your file explorer page.
+- Once downloaded, you will see the game as an application on your file explorer page, simply double click the application.
+- When the application opens, put your email and password that you would use for your GOG account.
+
 ![Screenshot #10](https://github.com/user-attachments/assets/212d4d2d-9edf-478f-9e0d-a5122dade00b)
+
+![Screenshot #12](https://github.com/user-attachments/assets/66b19e80-04a7-4141-9ecf-70bc869544de)
+
 
