@@ -3,7 +3,7 @@
 #### In this guide, you will learn how to get started with GOG. These are the features that this guide will cover:
 1. [What is GOG?](#what-is-gog)
 2. [How to search for games](#how-to-search-for-games)
-3. How to purchase a game
+3. [How to purchase a game](#how-to-purchase-a-game)
 4. How to run a game
 
 
@@ -16,6 +16,21 @@ GOG is a digital distribution platform to:
 ![Screenshot #1](https://github.com/user-attachments/assets/b40b2093-c174-430b-830e-0a899a72a0c4)
 
 ## How to search for games
+- Go to the magnifying glass icon at the top of the screen and click on it to search for the game you want.
+### Prerequisites
+- You must have an account
+![Screenshot #2](https://github.com/user-attachments/assets/e77cb9a1-401d-400f-a189-ec201ea37969)
+![Screenshot #17](https://github.com/user-attachments/assets/6e8c0a26-c65d-494d-beb6-6612dae7cde7)
+
+## How to purchase a game
+- When you click on the game you're interested in, a page for the game will appear.
+- The page will contain a description of the games contents.
+- You will also see the amount of space that the game will take on your computer.
+- Simply click on the "check out now" text to add the game to your cart for purchase.
+
+![Screenshot #4](https://github.com/user-attachments/assets/42e9d447-c39c-4f9e-ba54-76087e90434f)
+![Screenshot (51)](https://github.com/user-attachments/assets/98f46849-1f0e-495c-ade7-74c6ee72458c)
+
 
 
 
