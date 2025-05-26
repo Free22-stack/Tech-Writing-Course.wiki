@@ -24,16 +24,17 @@ GOG is a digital distribution platform to:
 ![Screenshot #17](https://github.com/user-attachments/assets/6e8c0a26-c65d-494d-beb6-6612dae7cde7)
 
 ## How to purchase a game
-- When you click on the game you're interested in, a page for the game will appear.
-- The page will contain a description of the games contents.
-- You will also see the amount of space that the game will take on your computer.
-- Simply click on the "check out now" text to add the game to your cart for purchase.
+1. When you click on the game you're interested in, a page for the game will appear.
+2. The page will contain a description of the games contents.
+3. You will also see the amount of space that the game will take on your computer.
+4. Simply click on the "check out now" text to add the game to your cart for purchase.
 
 ![Screenshot #4](https://github.com/user-attachments/assets/42e9d447-c39c-4f9e-ba54-76087e90434f)
 ![Screenshot (51)](https://github.com/user-attachments/assets/98f46849-1f0e-495c-ade7-74c6ee72458c)
 
 - You will see an icon on the cart icon at the top right screen.
 - There will be several payment options.
+
 ![Screenshot (52)](https://github.com/user-attachments/assets/f9b24eb6-5999-46d9-81a3-814203292580)
 
 - Once you've paid, go to the "games" option under your account name.
@@ -52,8 +53,8 @@ GOG is a digital distribution platform to:
 - When you click on the game in your collection, you will have the option to download the game onto your computer.
 ![Screenshot #7 (Cropped)](https://github.com/user-attachments/assets/74f7eddb-235b-457e-b87c-7a6f89e81a47)
 
-- 1. Once downloaded, you will see the game as an application on your file explorer page, simply double click the application.
-- 2. When the application opens, put your email and password that you would use for your GOG account.
+- Once downloaded, you will see the game as an application on your file explorer page, simply double click the application.
+- When the application opens, put your email and password that you would use for your GOG account.
 
 ![Screenshot #10](https://github.com/user-attachments/assets/212d4d2d-9edf-478f-9e0d-a5122dade00b)
 
@@ -67,4 +68,6 @@ GOG is a digital distribution platform to:
 
 ![Screenshot #15 (Cropped)](https://github.com/user-attachments/assets/544fc18b-b6da-4c57-bbe8-40a97ed721cd)
 
+## Summary
 
+Thanks to GOG, you are able to download 
