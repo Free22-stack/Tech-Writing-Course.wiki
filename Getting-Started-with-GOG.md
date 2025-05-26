@@ -31,11 +31,15 @@ GOG is a digital distribution platform to:
 ![Screenshot #4](https://github.com/user-attachments/assets/42e9d447-c39c-4f9e-ba54-76087e90434f)
 ![Screenshot (51)](https://github.com/user-attachments/assets/98f46849-1f0e-495c-ade7-74c6ee72458c)
 
-- You will see an icon on the cart icon at the top right screen
-- There will be several payment options
+- You will see an icon on the cart icon at the top right screen.
+- There will be several payment options.
 ![Screenshot (52)](https://github.com/user-attachments/assets/f9b24eb6-5999-46d9-81a3-814203292580)
 
-- Once you've paid, go to the "games" option under your account name
+- Once you've paid, go to the "games" option under your account name.
+- You will see your collection of all the games you have purchased.
 
 ![Screenshot (53) (Cropped)](https://github.com/user-attachments/assets/75bb16a6-365e-4832-bc4a-9ee10c5068af)
-ame
+
+![Screenshot #6](https://github.com/user-attachments/assets/bfc8503d-f407-44a0-b5e1-4f59e57d97b0)
+
+
