@@ -35,7 +35,3 @@ GOG is a digital distribution platform to:
 
 ![Screenshot (52)](https://github.com/user-attachments/assets/f9b24eb6-5999-46d9-81a3-814203292580)
 
-
-
-
-
