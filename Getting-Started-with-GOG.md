@@ -70,4 +70,7 @@ GOG is a digital distribution platform to:
 
 ## Summary
 
-Thanks to GOG, you are able to download 
+Thanks to GOG, you are able to easily download games to your computer without worrying about the limitations of cloud storage. While it's true that GOG may not have as much of an extensive list of well-known games compared to it's competitors, GOG makes up for it with it's catalog of obscure and older titles. GOG is still considered to be the best source to acquire older games, especially considering the various technical difficulties that come with running old games on modern hardware. This infographic from 2022 shows the vast catalog of games available, as well as the titles exclusive to the platform.
+
+![4](https://github.com/user-attachments/assets/58f010f2-e811-4b82-8f96-61f52ee86bff)
+
