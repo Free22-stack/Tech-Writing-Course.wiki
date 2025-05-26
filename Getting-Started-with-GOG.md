@@ -4,7 +4,7 @@
 1. [What is GOG?](#what-is-gog)
 2. [How to search for games](#how-to-search-for-games)
 3. [How to purchase a game](#how-to-purchase-a-game)
-4. How to run a game
+4. [How to run a game](#how-to-run-a-game)
 
 
 ## What is GOG?
@@ -42,4 +42,11 @@ GOG is a digital distribution platform to:
 
 ![Screenshot #6](https://github.com/user-attachments/assets/bfc8503d-f407-44a0-b5e1-4f59e57d97b0)
 
+## How to run a game
+
+- When you click on the game in your collection, you will have the option to download the game onto your computer.
+![Screenshot #7 (Cropped)](https://github.com/user-attachments/assets/74f7eddb-235b-457e-b87c-7a6f89e81a47)
+
+- Once downloaded, you will see the game as an application on your file explorer page.
+![Screenshot #10](https://github.com/user-attachments/assets/212d4d2d-9edf-478f-9e0d-a5122dade00b)
 
